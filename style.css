@@ -1,0 +1,126 @@
+:root {
+    --accent: #eb6e4b;
+    --glass-dark: rgba(15, 23, 42, 0.7);
+    --border: rgba(255, 255, 255, 0.15);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+body {
+    background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.3)), 
+                url('https://images.stockcake.com/public/4/3/7/437ee22f-5b83-447d-b367-444cfc56406c_large/sunset-clouds-beauty-stockcake.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: #fff;
+    padding: 20px;
+}
+
+.terminal-container { max-width: 1200px; margin: auto; }
+
+.glass-header {
+    background: var(--glass-dark);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--border);
+    padding: 20px 30px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.brand-box { 
+    display: flex; 
+    align-items: center; 
+    gap: 20px; 
+}
+
+.main-logo { 
+    height: 80px; /* Increased size for better circular visibility */
+    width: 80px;  /* Width must match height for a perfect circle */
+    object-fit: cover; /* Ensures the image doesn't stretch */
+    border-radius: 50%; /* This creates the circle */
+    border: 2px solid var(--accent);
+    padding: 5px; /* Creates a gap between the border and the logo */
+    background: rgba(255, 255, 255, 0.1); /* Subtle inner fill */
+    filter: drop-shadow(0 0 15px var(--accent));
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.main-logo:hover {
+    transform: scale(1.1) rotate(5deg);
+    filter: drop-shadow(0 0 25px var(--accent));
+    border-color: #fff;
+    background: rgba(235, 110, 75, 0.2);
+}
+.company-name {
+    font-size: 2.2rem;
+    font-weight: 800;
+    letter-spacing: 5px;
+    background: linear-gradient(to right, #fff, var(--accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: lightning-flicker 5s linear infinite;
+}
+
+@keyframes lightning-flicker {
+    0%, 90%, 100% { opacity: 1; filter: brightness(1); }
+    92% { opacity: 0.7; filter: brightness(3); }
+    94% { opacity: 1; filter: brightness(1); }
+}
+
+#live-clock { font-family: monospace; font-size: 1.4rem; color: var(--accent); }
+
+.search-command { margin-bottom: 30px; }
+.input-wrapper { display: flex; gap: 10px; max-width: 550px; }
+.input-wrapper input {
+    flex: 1; padding: 15px 25px; border-radius: 12px; border: none;
+    background: rgba(255,255,255,0.95); font-weight: 600; color: #0f172a; outline: none;
+}
+.input-wrapper button {
+    padding: 15px 30px; border-radius: 12px; border: none;
+    background: var(--accent); color: #fff; font-weight: 800; cursor: pointer;
+    transition: 0.3s;
+}
+.monitor-feed { display: grid; grid-template-columns: 1fr 2fr; gap: 20px; }
+.glass {
+    background: var(--glass-dark);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--border);
+    border-radius: 25px;
+    padding: 35px;
+}
+
+.hero-card { text-align: center; border-bottom: 8px solid var(--accent); }
+#current-temp { font-size: 5rem; font-weight: 800; }
+#weather-icon { width: 130px; }
+
+.status-tag { 
+    background: var(--accent); display: inline-block; 
+    padding: 8px 20px; border-radius: 50px; font-size: 0.8rem; font-weight: 800;
+}
+
+.data-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+.label { font-size: 0.7rem; letter-spacing: 2px; opacity: 0.6; display: block; margin-bottom: 10px; }
+.widget h4 { font-size: 1.8rem; }
+
+.bar-bg { height: 5px; background: rgba(255,255,255,0.1); border-radius: 5px; margin-top: 15px; }
+.fill { height: 100%; background: var(--accent); width: 0%; transition: 1.2s ease-out; }
+.glass-footer { 
+    margin-top: 30px; 
+    padding: 40px; 
+    background: var(--glass-dark); 
+    border-radius: 25px; 
+    border: 1px solid var(--border); 
+}
+.footer-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-bottom: 25px; }
+.f-section h5 { color: var(--accent); font-size: 0.85rem; margin-bottom: 15px; letter-spacing: 2px; }
+.f-section p { font-size: 0.9rem; opacity: 0.8; margin-bottom: 8px; line-height: 1.4; }
+.f-bottom { text-align: center; font-size: 0.75rem; opacity: 0.4; border-top: 1px solid var(--border); padding-top: 20px; }
+
+@media (max-width: 1000px) {
+    .monitor-feed { grid-template-columns: 1fr; }
+    .data-grid { grid-template-columns: 1fr 1fr; }
+    .footer-grid { grid-template-columns: 1fr; text-align: center; }
+}
