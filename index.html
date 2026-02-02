@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azifah | Atmos Monitoring Terminal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="terminal-container">
+        <header class="glass-header">
+            <div class="brand-box">
+                <img src="file:///C:/Users/USER/Downloads/Gemini_Generated_Image_jdu8lqjdu8lqjdu8.png" alt="Azifah Logo" class="main-logo">
+                <div class="brand-text">
+                    <h1 class="company-name">AZIFAH</h1>
+                    <span class="tagline">ATMOS MONITORING SYSTEM</span>
+                </div>
+            </div>
+            <div id="live-clock">00:00:00</div>
+        </header>
+
+        <div class="search-command">
+            <div class="input-wrapper">
+                <input type="text" id="target-city" placeholder="Input target city..." spellcheck="false">
+                <button id="sync-btn">SEARCH</button>
+            </div>
+        </div>
+
+        <main class="monitor-feed" id="main-feed" style="display: none;">
+            <div class="hero-card glass">
+                <div class="meta-info">
+                    <h2 id="display-city">--</h2>
+                    <p id="display-date">--</p>
+                </div>
+                <div class="reading-box">
+                    <img src="" id="weather-icon">
+                    <h3 id="current-temp">--°C</h3>
+                </div>
+                <div class="status-tag" id="weather-condition">SYSTEM READY</div>
+            </div>
+
+            <div class="data-grid">
+                <div class="widget glass">
+                    <span class="label">WIND VELOCITY</span>
+                    <h4 id="val-wind">-- m/s</h4>
+                    <div class="bar-bg"><div id="bar-wind" class="fill"></div></div>
+                </div>
+                <div class="widget glass">
+                    <span class="label">HUMIDITY</span>
+                    <h4 id="val-humidity">--%</h4>
+                    <div class="bar-bg"><div id="bar-humidity" class="fill"></div></div>
+                </div>
+                <div class="widget glass">
+                    <span class="label">BAROMETRIC PRESSURE</span>
+                    <h4 id="val-pressure">-- hPa</h4>
+                </div>
+                <div class="widget glass">
+                    <span class="label">VISIBILITY RANGE</span>
+                    <h4 id="val-visibility">-- km</h4>
+                </div>
+                <div class="widget glass">
+                    <span class="label">THERMAL PERCEPTION</span>
+                    <h4 id="val-feels">--°C</h4>
+                </div>
+                <div class="widget glass">
+                    <span class="label">CLOUD DENSITY</span>
+                    <h4 id="val-clouds">--%</h4>
+                </div>
+            </div>
+        </main>
+
+        <footer class="glass-footer">
+            <div class="footer-grid">
+                <div class="f-section">
+                    <h5>TECHNICAL SUPPORT</h5>
+                    <p>📧 Email: systems@azifah.com</p>
+                    <p>📞 Terminal: +1 (555) AZIFAH-01</p>
+                    <p>🌐 Web: azifah.atmos.monitor</p>
+                </div>
+                <div class="f-section">
+                    <h5>COMMAND CENTER</h5>
+                    <p>📍 Location: Vijayawada Node</p>
+                    <p>👤 Project: Azifah Atmos</p>
+                    <p>🛠️ Status: All Channels Secured</p>
+                </div>
+                <div class="f-section">
+                    <h5>DATA TELEMETRY</h5>
+                    <p>⏱️ Refresh: Real-time</p>
+                    <p>🛡️ Encryption: Active</p>
+                </div>
+            </div>
+            <div class="f-bottom">
+                &copy; 2026 AZIFAH TECHNOLOGIES. POWERED BY REAL-TIME DATA ANALYSIS.
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
